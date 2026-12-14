@@ -21,11 +21,19 @@
 
 💻 Atuo como **desenvolvedora fullstack**, com foco em **Django (back-end)** e **React + Vite, Vue para Fluig (front-end)**.
 
-📊 Estudando **análise de dados** com Python.
-
 📝 Atualmente participo como bolsista do projeto **iFocus**, em parceria com o MEC.
 
 👩🏻‍💻 Desenvolvedora de Processos para Strategi Consultoria.
+
+---
+
+## 📊 O que estou estudando agora
+
+* Python para análise de dados
+* Manipulação e limpeza de dados com Pandas e NumPy
+* Visualização de dados e storytelling com dados
+* Notebooks (Jupyter) e dashboards com Streamlit
+* Estruturas de dados e algoritmos em grafos
 
 ---
 
